@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
-<meta name="description" content="Zaki's Saved-Post Cookbook — 1,272 meals from saved posts, with recipes, calories and protein per person, and tap-to-cook steps.">
+<meta name="description" content="Mr Meep's Good Recipes to Try — 1,272 meals from saved posts, with recipes, calories and protein per person, and tap-to-cook steps.">
 <link rel="icon" href="data:,">
-<title>Saved-Post Cookbook — From My Saved Folder</title>
+<title>Mr Meep's Good Recipes to Try</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -131,19 +131,19 @@ details.ingfold li.done .box{background:var(--acc)}
 <div class="wrap">
   <header class="hero">
     <div class="book" aria-hidden="true">
-      <div class="bt">FROM MY<br>SAVED FOLDER</div>
-      <div class="bs">Zaki's saved-posts cookbook</div>
+      <div class="bt">MR MEEP'S<br>GOOD RECIPES<br>TO TRY</div>
+      <div class="bs">by Eat with Mr Meep</div>
       <div class="bn">1,272 meals to attempt,<br>one story at a time</div>
       <div class="ba">@eatwithmrmeep</div>
     </div>
     <div>
-      <div class="kick">From my saved folder</div>
-      <h1>Saved-Post<br>Cookbook</h1>
-      <p class="lede"><b>1,272 meals</b> from Zaki's saved posts · <b>723 with the full recipe</b>. 584 recipes generated from video, quantities approx. where not stated · 161 watch-the-video.</p>
+      <div class="kick">Eat with Mr Meep</div>
+      <h1>Mr Meep's Good<br>Recipes to Try</h1>
+      <p class="lede"><b>1,272 meals</b> from Eat with Mr Meep's saved posts · <b>723 with the full recipe</b>. 584 recipes generated from video, quantities approx. where not stated · 161 watch-the-video.</p>
       <p class="snap">Snapshot of Dec 29, 2026 · refreshed monthly · calories &amp; protein are approx. per person · every recipe credits its creator</p>
       <div class="btnrow">
         <a class="btn solid" href="#recipes">Browse the recipes</a>
-        <button class="btn" id="dlBtn" type="button">Download this cookbook (HTML)</button>
+        <button class="btn" id="dlBtn" type="button">Download Mr Meep's Good Recipes to Try (HTML)</button>
       </div>
       <div class="stats">
         <div class="stat"><b>1,272</b><span>meals</span></div>
@@ -187,7 +187,7 @@ details.ingfold li.done .box{background:var(--acc)}
 
   <footer>
     <p>Every recipe belongs to its creator — tap their @ or the original post link on any recipe to see it where it was posted, and tag them if you attempt it. Recipes marked “Generated from video” were written from what the video shows and says; quantities are approx. where the creator didn't state them. Nutrition is an approximate per-person estimate.</p>
-    <p>From My Saved Folder · @eatwithmrmeep · snapshot Dec 29, 2026, refreshed monthly.</p>
+    <p>Mr Meep's Good Recipes to Try · @eatwithmrmeep · snapshot Dec 29, 2026, refreshed monthly.</p>
   </footer>
 </div>
 
@@ -359,7 +359,7 @@ document.addEventListener("keydown",function(e){
 document.getElementById("dlBtn").addEventListener("click",function(){
   var blob=new Blob(["<!doctype html>\n"+document.documentElement.outerHTML],{type:"text/html"});
   var a=document.createElement("a");a.href=URL.createObjectURL(blob);
-  a.download="saved-post-cookbook.html";document.body.appendChild(a);a.click();a.remove();
+  a.download="mr-meeps-good-recipes-to-try.html";document.body.appendChild(a);a.click();a.remove();
   setTimeout(function(){URL.revokeObjectURL(a.href)},4000);
 });
 renderChips();render();
